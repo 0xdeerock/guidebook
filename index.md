@@ -14,7 +14,7 @@ import { data as guides } from "./guides.data.mjs";
 
 <div class="home-intro">
   <img :src="withBase('/deerock.png')" alt="Deerock">
-  <p>From hype to how. Panduan tertulis dari video <a href="https://www.instagram.com/0xdeerock/">@0xdeerock</a>: prompt yang tinggal di-copy, link tool-nya, dan langkah lengkapnya.</p>
+  <p>Bedah cara kerja tech & AI. Panduan tertulis dari video <a href="https://www.instagram.com/0xdeerock/">@0xdeerock</a>: prompt yang tinggal di-copy, link tool & repo-nya, dan langkah lengkapnya.</p>
 </div>
 
 <ul class="guide-list">

@@ -45,6 +45,6 @@ export default defineConfig({
     darkModeSwitchLabel: "Tema",
     sidebarMenuLabel: "Menu",
     returnToTopLabel: "Kembali ke atas",
-    footer: { message: "From hype to how. Dijelasin dalam Bahasa Indonesia.", copyright: "@0xdeerock" },
+    footer: { message: "Bedah cara kerja tech & AI. Dijelasin dalam Bahasa Indonesia.", copyright: "@0xdeerock" },
   },
 });
