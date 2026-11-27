@@ -1,7 +1,7 @@
 ---
 title: Riset Tren 30 Hari Lintas Platform Pakai 1 Perintah (last30days-skill)
 short: Riset tren 30 hari (last30days)
-description: Cheat sheet pasang dan 5 contoh prompt siap pakai untuk last30days-skill (MIT): menyisir Reddit, transkrip YouTube, Hacker News, dan X dalam satu perintah.
+description: "Cheat sheet pasang dan 5 contoh prompt siap pakai untuk last30days-skill (MIT): menyisir Reddit, transkrip YouTube, Hacker News, dan X dalam satu perintah."
 video: "015"
 tool: last30days-skill
 dicek: 2026-11-27
